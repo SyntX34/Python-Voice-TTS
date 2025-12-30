@@ -1,0 +1,9 @@
+test
+test/*
+voices/female_voices/*
+voices/my_voice/*
+__pycache__
+__pycache__/*
+*.pyc
+.vscode
+output/*
